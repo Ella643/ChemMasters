@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChemMaster - Chemistry Study Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚗️</span>
+                <span class="logo-text">ChemMaster</span>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Dashboard</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="notes.html" class="nav-link">Notes</a>
+                <a href="flashcards.html" class="nav-link">Flashcards</a>
+                <a href="quiz.html" class="nav-link">Quizzes</a>
+                <a href="equations.html" class="nav-link">Equations</a>
+                <a href="reactions.html" class="nav-link">Reactions</a>
+                <a href="progress.html" class="nav-link">Progress</a>
+            </div>
+            <div class="nav-mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Welcome Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Welcome to ChemMaster</h1>
+                <p class="subtitle">Your complete Year 10 Chemistry study companion</p>
+            </div>
+        </section>
+
+        <!-- Dashboard Container -->
+        <div class="container">
+            <!-- User Profile Card -->
+            <section class="profile-quick-view">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <img id="dashboardAvatar" src="assets/avatars/avatar1.svg" alt="User Avatar" class="profile-avatar">
+                        <div class="profile-info">
+                            <h2 id="dashboardUsername">Guest Student</h2>
+                            <p class="profile-subtitle">Chemistry Learner</p>
+                        </div>
+                    </div>
+                    <a href="profile.html" class="btn btn-secondary">Edit Profile</a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="quick-stats">
+                    <div class="stat-item">
+                        <span class="stat-icon">📚</span>
+                        <div class="stat-content">
+                            <p class="stat-label">Quizzes Completed</p>
+                            <p class="stat-value" id="quizCount">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">🔥</span>
+                        <div class="stat-content">
+                            <p class="stat-label">Study Streak</p>
+                            <p class="stat-value" id="streakCount">0 days</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">⭐</span>
+                        <div class="stat-content">
+                            <p class="stat-label">Average Score</p>
+                            <p class="stat-value" id="avgScore">--%</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">🎖️</span>
+                        <div class="stat-content">
+                            <p class="stat-label">Achievements</p>
+                            <p class="stat-value" id="achievementCount">0</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Overall Progress -->
+            <section class="progress-section">
+                <h3>Course Progress</h3>
+                <div class="progress-container">
+                    <div class="progress-bar-wrapper">
+                        <div class="progress-label">
+                            <span>Overall Completion</span>
+                            <span id="overallPercent">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="overallProgressFill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Daily Question -->
+            <section class="daily-question">
+                <h3>Daily Chemistry Challenge</h3>
+                <div class="question-card">
+                    <p class="question-text" id="dailyQuestion">Loading today's question...</p>
+                    <button class="btn btn-primary" id="revealAnswerBtn">Reveal Answer</button>
+                    <div id="answerContent" class="answer-content hidden">
+                        <p class="answer-text" id="dailyAnswer"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Access Buttons -->
+            <section class="quick-access">
+                <h3>Quick Access</h3>
+                <div class="button-grid">
+                    <a href="notes.html" class="btn-card">
+                        <span class="btn-icon">📖</span>
+                        <span class="btn-label">Study Notes</span>
+                    </a>
+                    <a href="flashcards.html" class="btn-card">
+                        <span class="btn-icon">🎴</span>
+                        <span class="btn-label">Flashcards</span>
+                    </a>
+                    <a href="quiz.html" class="btn-card">
+                        <span class="btn-icon">✏️</span>
+                        <span class="btn-label">Practice Tests</span>
+                    </a>
+                    <a href="equations.html" class="btn-card">
+                        <span class="btn-icon">⚙️</span>
+                        <span class="btn-label">Equation Balancer</span>
+                    </a>
+                    <a href="reactions.html" class="btn-card">
+                        <span class="btn-icon">💥</span>
+                        <span class="btn-label">Reaction Identifier</span>
+                    </a>
+                    <a href="progress.html" class="btn-card">
+                        <span class="btn-icon">📊</span>
+                        <span class="btn-label">Progress Tracker</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Study Tips -->
+            <section class="study-tips">
+                <h3>Study Tips</h3>
+                <div class="tips-container">
+                    <div class="tip-card">
+                        <h4>📝 Consistent Notes</h4>
+                        <p>Review your notes daily for better retention of chemistry concepts.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🔄 Spaced Repetition</h4>
+                        <p>Use flashcards to review key concepts at strategic intervals.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🧪 Practice Problems</h4>
+                        <p>Complete practice tests and equation balancing exercises regularly.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>🎯 Focus Areas</h4>
+                        <p>Use the Progress Tracker to identify and focus on weaker topics.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 ChemMaster. Study offline, learn anywhere. 🧪</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
